@@ -239,3 +239,9 @@ and dashboard logic are exercised against real TENT output. The configuration to
 configuration, the configurations deployed in `containers/tent/*/agent_configs`, a template per registered class, the
 four node templates, a legacy-spelled file, and the stepped construction check; the Configuration mode of the dashboard
 runs headless through Streamlit's AppTest.
+
+## License
+
+This project is licensed under the Apache License, Version 2.0; see [LICENSE](LICENSE) for the terms and
+[NOTICE](NOTICE) for the copyright notice and the United States Government disclaimer. Copyright (c) 2026,
+Battelle Memorial Institute.
